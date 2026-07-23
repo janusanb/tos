@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+
+# Generated locally. Never publish source documents or AI analysis by default.
+data/raw/*
+!data/raw/.gitkeep
+data/analyzed/*
+!data/analyzed/.gitkeep

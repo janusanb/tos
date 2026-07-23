@@ -1,0 +1,43 @@
+{
+  "name": "terms-compared",
+  "version": "0.1.0",
+  "description": "Static, source-linked comparison of password manager terms of service",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "fetch": "node scripts/fetch.js",
+    "analyze": "node scripts/analyze.js",
+    "generate": "node scripts/generate.js",
+    "public-check": "node scripts/check-public.js",
+    "check": "npm run public-check && npm run lint && npm run build"
+  },
+  "keywords": [
+    "terms-of-service",
+    "comparison",
+    "password-managers"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "cheerio": "^1.2.0",
+    "dotenv": "^17.4.2",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@vitejs/plugin-react": "^6.0.4",
+    "eslint": "^10.7.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.3",
+    "globals": "^17.7.0",
+    "vite": "^8.1.5"
+  }
+}
